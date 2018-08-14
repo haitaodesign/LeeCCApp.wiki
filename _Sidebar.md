@@ -4,6 +4,7 @@
 ### 如何快速开始一个项目？
 * [项目搭建](https://github.com/haitaodesign/LeeCCApp/wiki/项目搭建)
 ### 基础组件
+* [View组件](https://github.com/haitaodesign/LeeCCApp/wiki/View组件)
 ### 常用API
 ### 自定义组件封装
 ### 第三方组件使用
